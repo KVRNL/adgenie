@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.15** — 2026-12-17
+  - Updates to how AdGenie handles KVRNL accounts and PCs that have been blocked. Nothing changes for anyone else.
+  - Your own designs, photos and exports are never touched.
+
 **v1.1.14** — 2026-12-17
   - AdGenie now uses KVRNL's own servers at kvrnl.io for license checks, usage info and bug reports.
   - Nothing to do on your end: your key, settings and designs carry over as they are.
@@ -92,10 +96,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Pick your AI engine, model and output right in the AI Studio header. Newest Claude models added: Sonnet 5, Opus 5 and Fable 5.1.
   - Export fixes: AI-mode size presets now scale instead of cropping, PDF from AI mode is a real PDF, and blur effects and the snap grid export correctly.
   - Stop now really stops Claude Code, long AI sessions no longer stall, and keyboard shortcuts stay out of text boxes and AI mode. Plus smaller fixes throughout.
-
-**v1.1.10** — 2026-08-18
-  - Downloads and automatic updates now come straight from KVRNL's own servers instead of a third-party host. Updates are quicker and more reliable, and nothing inside the app itself has changed.
-  - If you installed this app before today, please download it once more from kvrnl.io. Older copies still look for updates at the old location and can't carry themselves across the move — this one time has to be done by hand.
 
 Full history → **[kvrnl.io/changelog/adgenie](https://kvrnl.io/changelog/adgenie/)**
 
