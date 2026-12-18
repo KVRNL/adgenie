@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.14** — 2026-12-17
+  - AdGenie now uses KVRNL's own servers at kvrnl.io for license checks, usage info and bug reports.
+  - Nothing to do on your end: your key, settings and designs carry over as they are.
+
 **v1.1.13** — 2026-09-26
   - New in Settings: "Share usage info with KVRNL". When it's on, AdGenie sends us short notes about which features you use, any errors, and basic PC details like your Windows version and screen size, so we can see what to improve and fix problems faster. Your designs, photos, prompts and files never leave your PC, and you can turn it off anytime.
   - License checks now include your AdGenie version, so we can see which versions are in use and keep license keys secure.
@@ -92,11 +96,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v1.1.10** — 2026-08-18
   - Downloads and automatic updates now come straight from KVRNL's own servers instead of a third-party host. Updates are quicker and more reliable, and nothing inside the app itself has changed.
   - If you installed this app before today, please download it once more from kvrnl.io. Older copies still look for updates at the old location and can't carry themselves across the move — this one time has to be done by hand.
-
-**v1.1.9** — 2026-07-05
-  - AI Studio can now build with the full webpage toolbox — callouts, notices, buttons, badges, cards, lists, tables, inline SVG icons, and embedded photos — all composed into your design.
-  - Real, scannable QR codes: type a link in the new QR field and the AI drops a working QR into the design.
-  - Everything the AI builds always fits inside the fixed canvas frame — never larger, never cut off.
 
 Full history → **[kvrnl.io/changelog/adgenie](https://kvrnl.io/changelog/adgenie/)**
 
