@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.16** — 2026-12-18
+  - Settings → About → Manage license now opens My Account on kvrnl.io, where your key and Release device are.
+  - The Claude model names now read the same in Settings and in the AI Studio.
+
 **v1.1.15** — 2026-12-17
   - Updates to how AdGenie handles KVRNL accounts and PCs that have been blocked. Nothing changes for anyone else.
   - Your own designs, photos and exports are never touched.
@@ -89,13 +93,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Stronger license protection: AdGenie stays fully locked until your key is confirmed, and your license details are now stored securely on your PC.
   - More reliable license checks: a hiccup on our license server no longer says your key is invalid, and startup shows "Checking your license" instead of seeming to do nothing. Offline, AdGenie keeps working for up to 14 days, then asks you to go online once.
   - Fixed: dragging a file onto the AdGenie window could replace your design and lose your work.
-
-**v1.1.11** — 2026-09-06
-  - Codex is here: choose Codex · ChatGPT as your AI engine and design with your ChatGPT account — no API key needed.
-  - New Image output in AI Studio: ChatGPT generates a real picture for your post straight onto the canvas, ready to export.
-  - Pick your AI engine, model and output right in the AI Studio header. Newest Claude models added: Sonnet 5, Opus 5 and Fable 5.1.
-  - Export fixes: AI-mode size presets now scale instead of cropping, PDF from AI mode is a real PDF, and blur effects and the snap grid export correctly.
-  - Stop now really stops Claude Code, long AI sessions no longer stall, and keyboard shortcuts stay out of text boxes and AI mode. Plus smaller fixes throughout.
 
 Full history → **[kvrnl.io/changelog/adgenie](https://kvrnl.io/changelog/adgenie/)**
 
