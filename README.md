@@ -71,6 +71,14 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.1.17** — 2026-12-18
+  - AdGenie has a fresh look that matches the other KVRNL apps: new colours, type and icons. Everything is where it was.
+  - Settings now opens in its own window, with General, AI, Updates, Account, Help & support and About down the left.
+  - New Account page: see your license status, copy your key or this PC's ID, and open your KVRNL account.
+  - Updates now shows what's new in the latest versions.
+  - Report a problem can now include a screenshot of AdGenie, and you can still attach your own picture.
+  - Your settings are kept exactly as they were.
+
 **v1.1.16** — 2026-12-18
   - Settings → About → Manage license now opens My Account on kvrnl.io, where your key and Release device are.
   - The Claude model names now read the same in Settings and in the AI Studio.
@@ -86,13 +94,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 **v1.1.13** — 2026-09-26
   - New in Settings: "Share usage info with KVRNL". When it's on, AdGenie sends us short notes about which features you use, any errors, and basic PC details like your Windows version and screen size, so we can see what to improve and fix problems faster. Your designs, photos, prompts and files never leave your PC, and you can turn it off anytime.
   - License checks now include your AdGenie version, so we can see which versions are in use and keep license keys secure.
-
-**v1.1.12** — 2026-09-25
-  - New activation screen: clear steps for creating a free KVRNL account and getting your key, with buttons that open the right page for each step. Handy if you downloaded AdGenie from somewhere other than kvrnl.io.
-  - Activating is easier: a Paste button, pasted keys are cleaned up automatically, and every problem comes with plain-English help and the right next step.
-  - Stronger license protection: AdGenie stays fully locked until your key is confirmed, and your license details are now stored securely on your PC.
-  - More reliable license checks: a hiccup on our license server no longer says your key is invalid, and startup shows "Checking your license" instead of seeming to do nothing. Offline, AdGenie keeps working for up to 14 days, then asks you to go online once.
-  - Fixed: dragging a file onto the AdGenie window could replace your design and lose your work.
 
 Full history → **[kvrnl.io/changelog/adgenie](https://kvrnl.io/changelog/adgenie/)**
 
